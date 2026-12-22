@@ -1,0 +1,55 @@
+{
+  "classifier": "Logistic Regression",
+  "regressor": "Ridge Regression",
+  "feature_set": "core",
+  "numeric_features": [
+    "PreviousGrade",
+    "AttendanceAvg",
+    "StudyHoursAvg",
+    "AssignmentsCompleted",
+    "DisciplinaryActions",
+    "EngagementScore"
+  ],
+  "categorical_features": [],
+  "decision_threshold": 0.44,
+  "high_risk_threshold": 0.62,
+  "risk_cutoff_final_grade": 60.0,
+  "training_rows": 1000,
+  "test_metrics_default_threshold": {
+    "threshold": 0.5,
+    "accuracy": 0.68,
+    "precision": 0.3953488372093023,
+    "recall": 0.7391304347826086,
+    "specificity": 0.6623376623376623,
+    "f1": 0.5151515151515151,
+    "f2": 0.6296296296296297,
+    "roc_auc": 0.7529644268774703,
+    "pr_auc": 0.4784631743171385,
+    "brier": 0.20788346850126005,
+    "tn": 102,
+    "fp": 52,
+    "fn": 12,
+    "tp": 34
+  },
+  "test_metrics_tuned_threshold": {
+    "threshold": 0.44,
+    "accuracy": 0.66,
+    "precision": 0.3854166666666667,
+    "recall": 0.8043478260869565,
+    "specificity": 0.6168831168831169,
+    "f1": 0.5211267605633803,
+    "f2": 0.6607142857142857,
+    "roc_auc": 0.7529644268774703,
+    "pr_auc": 0.4784631743171385,
+    "brier": 0.20788346850126005,
+    "tn": 95,
+    "fp": 59,
+    "fn": 9,
+    "tp": 37
+  },
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "python": "3.13.18"
+  },
+  "intended_use": "Advisory early warning for instructors. Not for automated decisions about students."
+}

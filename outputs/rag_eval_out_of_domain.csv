@@ -1,0 +1,9 @@
+question,top_score,refused,confidence
+Who won the cricket world cup in 2011?,0.0,True,none
+What is the current price of bitcoin?,0.367,False,low
+Give me a recipe for biryani,0.0,True,none
+How do I fix a flat bicycle tyre?,0.0,True,none
+What is the capital of Australia?,0.0,True,none
+Who is the prime minister of Japan?,0.0,True,none
+Explain how neural networks are trained,0.436,False,low
+What are the best tourist spots in Turkey?,0.481,False,low

@@ -1,0 +1,18 @@
+feature,type,test,at_risk_median,not_at_risk_median,effect_size,p_value,significant_at_0.05
+PreviousGrade,numeric,Mann-Whitney U,68.07090404739346,77.23884024279131,0.537532247687224,1.3546265413446363e-33,True
+StudyHoursAvg,numeric,Mann-Whitney U,14.864197803975841,17.348844040345618,0.1902653867871259,1.169026942348164e-05,True
+EngagementScore,numeric,Mann-Whitney U,-0.060923913927253784,0.05217852913708887,0.14766798418972327,0.0006691707570360574,True
+AttendanceAvg,numeric,Mann-Whitney U,84.64040196840334,86.3848866043966,0.13031055900621114,0.0026818504195315193,True
+ExtracurricularActivities,numeric,Mann-Whitney U,1.0,2.0,0.10508187464709207,0.012350203658527393,True
+AssignmentsCompleted,numeric,Mann-Whitney U,13.0,12.0,-0.05883681535855456,0.17428839494938753,False
+SleepHours,numeric,Mann-Whitney U,6.857886692361358,6.973070828719996,0.06040481511580653,0.17820555999197452,False
+DisciplinaryActions,numeric,Mann-Whitney U,0.0,0.0,-0.0426877470355731,0.19340908336141271,False
+Online Classes Taken,categorical,Chi-square,,,0.025878578635077646,0.4131559299873959,False
+ParentalSupport,categorical,Chi-square,,,0.03597747368101336,0.5235151515853136,False
+FamilyIncomeLevel,categorical,Chi-square,,,0.028114634246412987,0.6735343182094,False
+CommuteTimeMinutes,numeric,Mann-Whitney U,31.0,32.0,0.01727837380011288,0.6906198194655788,False
+InternetAccess,categorical,Chi-square,,,0.009364661115751047,0.7671257744547507,False
+Gender,categorical,Chi-square,,,0.007509165910197687,0.8122994227833447,False
+SubjectStream,categorical,Chi-square,,,0.006237470768963561,0.980734968253742,False
+ClassSection,categorical,Chi-square,,,0.011979383774316168,0.9861483358842694,False
+Age,numeric,Mann-Whitney U,16.0,16.0,0.00028797289666859793,0.9944934821773456,False

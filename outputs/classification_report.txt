@@ -1,0 +1,12 @@
+Model: Logistic Regression
+Decision threshold: 0.44
+Test rows: 200
+
+              precision    recall  f1-score   support
+
+ not at risk      0.913     0.617     0.736       154
+     at risk      0.385     0.804     0.521        46
+
+    accuracy                          0.660       200
+   macro avg      0.649     0.711     0.629       200
+weighted avg      0.792     0.660     0.687       200

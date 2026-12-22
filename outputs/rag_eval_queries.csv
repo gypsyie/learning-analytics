@@ -1,0 +1,36 @@
+question,expected,top_source,rank_of_correct,top_score,confidence,answered
+How do I solve a quadratic equation?,05,05_mathematics_core.md,1,0.531,high,True
+What does the discriminant tell me?,05,05_mathematics_core.md,1,0.347,high,True
+How do I find the area of a circle?,05,05_mathematics_core.md,1,0.681,high,True
+What is SOH CAH TOA used for?,05,05_mathematics_core.md,1,0.517,high,True
+How is percentage change calculated?,05,05_mathematics_core.md,1,0.524,high,True
+What is the formula for kinetic energy?,06,06_physics_core.md,1,0.4,high,True
+State Newton's second law,06,06_physics_core.md,1,0.527,high,True
+How do I calculate weight from mass?,06,06_physics_core.md,1,0.585,high,True
+What is Ohm's law?,06,06_physics_core.md,1,0.424,high,True
+How are frequency and wavelength related to wave speed?,06,06_physics_core.md,1,0.604,high,True
+What is the difference between ionic and covalent bonds?,07,07_chemistry_core.md,1,0.532,high,True
+How do I convert grams to moles?,07,07_chemistry_core.md,1,0.646,low,True
+What does a pH below 7 mean?,07,07_chemistry_core.md,1,0.495,high,True
+How can I balance a chemical equation?,07,07_chemistry_core.md,1,0.538,high,True
+Where does photosynthesis take place?,08,08_biology_core.md,1,0.285,high,True
+What is the difference between mitosis and meiosis?,08,08_biology_core.md,1,0.358,high,True
+What ratio do you get when crossing two heterozygous parents?,08,08_biology_core.md,1,0.536,high,True
+What does the mitochondria do?,08,08_biology_core.md,1,0.385,high,True
+What is the accounting equation?,09,09_commerce_accounting_economics.md,1,0.516,high,True
+How do I calculate the break even quantity?,09,09_commerce_accounting_economics.md,1,0.563,high,True
+What does elasticity of demand measure?,09,09_commerce_accounting_economics.md,1,0.507,high,True
+What is opportunity cost?,09,09_commerce_accounting_economics.md,1,0.684,high,True
+How should I structure an essay paragraph?,10,10_writing_and_humanities_skills.md,1,0.564,high,True
+How do I judge whether a historical source is reliable?,10,10_writing_and_humanities_skills.md,1,0.607,high,True
+What should I do when I want to avoid plagiarism in references?,10,10_writing_and_humanities_skills.md,1,0.504,high,True
+How does the Pomodoro technique work?,02,02_study_skills_and_time_management.md,1,0.533,high,True
+What is spaced repetition and when should I review?,02,02_study_skills_and_time_management.md,1,0.552,high,True
+How do I take notes with the Cornell method?,02,02_study_skills_and_time_management.md,1,0.547,high,True
+How many minutes per mark should I spend in an exam?,03,03_exam_preparation_strategy.md,1,0.539,high,True
+What do command words like evaluate mean?,03,03_exam_preparation_strategy.md,1,0.625,high,True
+How much sleep do teenagers need?,04,04_attendance_engagement_and_wellbeing.md,1,0.531,high,True
+What is the attendance requirement?,01,01_course_handbook.md,1,0.397,low,True
+What is the penalty for handing in work late?,01,01_course_handbook.md,1,0.531,high,True
+When are office hours?,01,01_course_handbook.md,1,0.457,high,True
+Why does a final grade under 60 put a student on the support list?,01,01_course_handbook.md,1,0.636,high,True
